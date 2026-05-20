@@ -87,7 +87,7 @@
     "sw-precache-webpack-plugin": "0.11.5",
     "uuid": "^3.3.2",
     "webpack-cli": "^3.3.0",
-    "webpack-dev-server": "3.2.1",
+    "webpack-dev-server": "5.2.4",
     "webpack-manifest-plugin": "2.0.4",
     "whatwg-fetch": "3.0.0"
   },
